@@ -7,4 +7,4 @@ A Jupyter notebook working through pandas fundamentals ("The Mental Model").
 
 **Tools:** Python, pandas, Jupyter.
 
-> The source Excel file is not in this repo, so the first cells need it placed next to the notebook to re-run.
+The dataset `saas.xlsx` is in this folder, so the notebook runs as is.
