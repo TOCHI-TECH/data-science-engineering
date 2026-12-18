@@ -23,4 +23,4 @@ A home for my Data Science and Data Engineering projects and workflows.
 
 | Project | Area | Summary |
 | --- | --- | --- |
-| _(add yours here)_ | | |
+| [Pandas graded assignment](projects/data-science/pandas-graded-assignment/) | Data Science | pandas basics: loading Excel data, Series index alignment |
